@@ -2,9 +2,9 @@
 title: Publication
 permalink: /publications/
 ---
-[_Dissociating the behavioral and computational features of implicit motor learning and explicit perturbation detection_](https://www.biorxiv.org/content/10.64898/2026.06.25.734533v1)<br>
+[_Distinc computations underlie movement error parsing during implicit motor adaptation and perturbation detection_](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013)<br>
 Hyosub E Kim, Jack O Darley, Michael S Landy, Romeo Chua, Dusty J Fox<br>
-bioRxiv, 2026
+PLOS Computational Biology, 2026
 
 [_Individual limb measures of split-belt adaptation are correlated with shifts in lower limb position sense_](https://www.biorxiv.org/content/10.64898/2026.07.19.739475v1)<br>
 Jonathan Wood, Saunders Penn, Hyosub E Kim, Susanne M Morton<br>
