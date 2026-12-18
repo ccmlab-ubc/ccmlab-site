@@ -2,7 +2,7 @@
 title: Publication
 permalink: /publications/
 ---
-[_Distinc computations underlie movement error parsing during implicit motor adaptation and perturbation detection_](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013)<br>
+[_Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection_](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013)<br>
 Hyosub E Kim, Jack O Darley, Michael S Landy, Romeo Chua, Dusty J Fox<br>
 PLOS Computational Biology, 2026
 
