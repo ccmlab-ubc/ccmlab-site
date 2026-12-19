@@ -6,6 +6,10 @@ permalink: /publications/
 Hyosub E Kim, Jack O Darley, Michael S Landy, Romeo Chua, Dusty J Fox<br>
 PLOS Computational Biology, 2026
 
+[_How practice statistics shape motor control_](https://www.psyarxiv.org/preprint/dyyh6/v1)<br>
+Jonathan M Wood, Jeremy J thomas, Hyosub E Kim<br>
+PsyArXiv, 2026
+
 [_Individual limb measures of split-belt adaptation are correlated with shifts in lower limb position sense_](https://www.biorxiv.org/content/10.64898/2026.07.19.739475v1)<br>
 Jonathan Wood, Saunders Penn, Hyosub E Kim, Susanne M Morton<br>
 bioRxiv, 2026
